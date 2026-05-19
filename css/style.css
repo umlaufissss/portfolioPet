@@ -1,0 +1,191 @@
+
+body
+{
+    background-color: #FFF7E6;
+    max-height: 100vh;
+}
+
+.header
+{
+    display: flex;
+    background-color: #102E4A;
+    padding: 1%;
+
+    justify-content: space-around;
+    align-items: center;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header .navigation
+{
+    display: flex;
+}
+.header .navigation ul
+{
+    display: flex;
+    gap: 30px;
+
+    list-style: none;
+
+    color: #EAE0C8;
+    font-size: 20px;
+
+    display: flex;
+}
+
+.header h1
+{
+    padding-right: 20%;
+    color: #EAE0C8;
+}
+
+.header h1 span
+{
+    color: #708090;
+}
+
+.hero
+{
+    display: flex;
+    
+}
+
+.hero .text-apt
+{
+    padding: 1%;
+    margin: 5%;
+    max-width: 100%;
+    width: 30%;
+    background-color: #708090;
+
+    border-radius: 10px;
+
+    color: white;
+
+}
+
+.hero .text-apt .hello
+{
+    font-family: 'Monsieur La Doulaise';
+    font-size: 40px;
+
+    margin-left: 5%;
+}
+
+.hero .text-apt h1
+{
+    font-family:'Times New Roman', Times, serif'
+    ;
+    font-size: 60px;
+    margin-top: 0%;
+    margin-left: 5%;
+}
+
+.hero .text-apt h1 span
+{
+    color: #102E4A;
+}
+
+.hero .text-apt p
+{
+    margin-left: 5%;
+    font-size: 150%;
+}
+
+.botoes
+{
+    display: flex;
+
+    margin-top: 10%;
+    justify-content: center;
+    
+
+    gap: 20%;
+}
+
+.botoes a button
+{
+    background-color: #102E4A;
+    color: #FFF7E6;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 20px;
+
+    border-radius: 5px;
+    border: none;
+    text-align: center;
+
+    cursor: pointer;
+    transition-duration: 0.3s;
+    white-space:nowrap;
+}
+
+.botoes a button:hover
+{
+    background-color: #FFF7E6;
+    color: #102E4A;
+}
+
+.areaimg
+{
+    display: flex;
+
+    margin-top: 2%;
+
+    padding: 1%;
+    margin-left: 10%;
+    max-width: 100%;
+    width: 30%;
+
+
+    justify-content: right;
+}
+
+.areaimg .fotominha
+{
+    border-radius: 50%;
+
+    max-width: 100%;
+    max-height: 100%;
+
+
+    padding: 1%;
+
+    border: 10px solid #102E4A;
+}
+
+.areaimg .fotominha:active
+{
+    border: 20px solid #102E4A;
+}
+
+.rodape
+{
+    width: 100%;
+    background-color: #102E4A;
+    min-height: 100%;
+
+    text-align: center;
+}
+
+.rodape .logotipo
+{  
+    color: #EAE0C8;
+}
+
+.rodape h1 span
+{
+    color: #708090;
+}
+
+.rodape .navigation
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 30px;
+}
